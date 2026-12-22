@@ -1,0 +1,51 @@
+body {
+    background-color: #ffffff;
+    margin: 0;
+    font-family: 'times new roman', serif;
+}
+.title {   
+  text-align: center;
+  font-family: 'times new roman', serif;
+  font-size: 50px;
+  background-color: #e8dff5;
+  padding: 25px;
+  margin: 0;
+  border-bottom: 5px solid #d1b3e0;
+}
+.container {
+    text-align: center;
+}
+.box{
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    background-color:rgb(169, 123, 255);
+    margin: 10px;
+    text-align: center;
+    line-height: 200px;
+    border-radius: 10px;
+    color: white;
+    font-weight: light;
+    font-family: 'times new roman', serif;
+}
+header {
+    background-color: #e8dff5;
+    text-align: center;
+    padding: 40px;
+    border-bottom: 5px solid #d1b3e0;
+}
+header h1 {
+    font-size: 50px;
+    margin: 20px 0;
+}
+nav {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: light;
+    background-color: #e0cfe9;
+    text-align: center;
+    color: rgb(250, 247, 247);
+    padding: 10px;
+    text-align: center;
+}
